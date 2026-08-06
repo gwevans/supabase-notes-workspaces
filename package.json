@@ -1,0 +1,11 @@
+{
+  "name": "supabase-notes-workspaces",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node scripts/repro.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
